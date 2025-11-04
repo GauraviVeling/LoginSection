@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "654907675735",
+    "firebase_url": "https://signuploginfirebaserealt-9e0c5-default-rtdb.firebaseio.com",
+    "project_id": "signuploginfirebaserealt-9e0c5",
+    "storage_bucket": "signuploginfirebaserealt-9e0c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:654907675735:android:8daee79d7d4ad8f33c3f12",
+        "android_client_info": {
+          "package_name": "com.example.signuploginrealtime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC55kuwI4pjt5BzLlYOXpoH-pQgk18WTWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:654907675735:android:17e1f3354812fc0c3c3f12",
+        "android_client_info": {
+          "package_name": "com.example.yourapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC55kuwI4pjt5BzLlYOXpoH-pQgk18WTWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

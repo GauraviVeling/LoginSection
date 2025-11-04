@@ -1,16 +1,30 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'  // Firebase plugin
+}
 
-buildscript {
-    repositories {
-        google()
-        mavenCentral()
+android {
+    namespace "com.example.signuploginrealtime"
+    compileSdkVersion 34
+
+    defaultConfig {
+        applicationId "com.example.signuploginrealtime"
+        minSdkVersion 23
+        targetSdkVersion 34
+        versionCode 1
+        versionName "1.0"
     }
-    dependencies {
-        classpath("com.android.tools.build:gradle:8.5.2")  // Android Gradle plugin
-        classpath("com.google.gms:google-services:4.3.14") // Firebase plugin
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
     }
 }
 
-task clean(type: Delete) {
-    delete rootProject.buildDir
+dependencies {
+    implementation 'com.google.firebase:firebase-analytics:21.5.0'
+    implementation 'com.google.firebase:firebase-database:22.0.1'
+    implementation 'com.google.android.material:material:1.11.0' // ✅ Required for TextInputLayouts, etc.
 }
